@@ -15102,5 +15102,26 @@
     "runtimeMinutes": 47,
     "matchedVia": "upcmdb",
     "omdbNote": null
+  },
+  {
+    "id": "MOV-NEW-1795910108830-uhggs",
+    "title": "Mad Men: Season Six",
+    "studio": "Lions Gate",
+    "upc": "031398171911",
+    "ean": null,
+    "mediaType": "tv",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-11-28",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": false,
+    "includedMovies": [],
+    "year": "2013",
+    "language": "en",
+    "languageOverride": "en",
+    "languageReviewedAt": "2026-11-28T23:55:08.830Z"
   }
 ]
