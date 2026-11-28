@@ -15061,7 +15061,7 @@
     "tmdbId": 1104,
     "tmdbTitle": "Mad Men",
     "genre": "Drama",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uXCFvmlFeX2wSRJmkQg5AjVujpF.jpg",
     "overview": "Set in 1960-1970 New York, this sexy, stylized and provocative drama follows the lives of the ruthlessly competitive men and women of Madison Avenue advertising.",
     "imdbId": "tt0804503",
     "imdbRating": "8.7",
@@ -15070,7 +15070,10 @@
     "runtimeMinutes": null,
     "matchedVia": "tmdb-manual",
     "reviewStatus": "confirmed",
-    "reviewedAt": "2026-11-28T23:57:15.653Z"
+    "reviewedAt": "2026-11-28T23:57:15.653Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795910026941-ml8h0-main-mx12lbkq-k0tpw7.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/uXCFvmlFeX2wSRJmkQg5AjVujpF.jpg",
+    "posterLocked": true
   },
   {
     "id": "MOV-NEW-1795910041368-1dhzj",
