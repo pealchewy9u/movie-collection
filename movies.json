@@ -14969,5 +14969,26 @@
     "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795830078653-3xsjd-main-mwzqv2vv-1sbihv.jpg",
     "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/4LdpBXiCyGKkR8FGHgjKlphrfUc.jpg",
     "posterLocked": true
+  },
+  {
+    "id": "MOV-NEW-1795909851674-s2vrx",
+    "title": "Mad Men: Season One",
+    "studio": "Lions Gate",
+    "upc": "031398240761",
+    "ean": null,
+    "mediaType": "tv",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-11-28",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": false,
+    "includedMovies": [],
+    "year": "2007",
+    "language": "en",
+    "languageOverride": "en",
+    "languageReviewedAt": "2026-11-28T23:50:51.674Z"
   }
 ]
