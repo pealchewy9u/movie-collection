@@ -15075,5 +15075,32 @@
     "language": "en",
     "languageOverride": "en",
     "languageReviewedAt": "2026-11-28T23:54:01.368Z"
+  },
+  {
+    "id": "MOV-NEW-1795910057956-vyo0u",
+    "title": "Mad Men: Season Five",
+    "studio": "Lions Gate",
+    "upc": "031398154259",
+    "ean": null,
+    "mediaType": "movie",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-11-28",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": false,
+    "includedMovies": [],
+    "tmdbTitle": "Mad Men: Season Five",
+    "posterUrl": "https://imagestorage.org/031398154259.jpg",
+    "genre": "Drama",
+    "overview": "A drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper.",
+    "year": "2012",
+    "imdbId": "tt0804503",
+    "imdbRating": "8.7",
+    "runtimeMinutes": 47,
+    "matchedVia": "upcmdb",
+    "omdbNote": null
   }
 ]
