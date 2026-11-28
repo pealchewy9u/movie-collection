@@ -15148,9 +15148,22 @@
     "countryCode": null,
     "isBoxSet": false,
     "includedMovies": [],
-    "year": "2013",
+    "year": "2002",
     "language": "en",
     "languageOverride": "en",
-    "languageReviewedAt": "2026-11-28T23:55:08.830Z"
+    "languageReviewedAt": "2026-11-28T23:55:08.830Z",
+    "tmdbId": 6,
+    "tmdbTitle": "Strange Days at Blake Holsey High",
+    "genre": "Mystery",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hIcUkdPH91cwx5LdkZb8x8cYuom.jpg",
+    "overview": "Black Hole High is a Canadian science fiction television program which first aired in North America in October 2002 on NBC and Discovery Kids. It is set at the fictional boarding school of the title, where a Science Club investigates mysterious phenomena, most of which is centered around a wormhole located on the school grounds. Spanning four seasons, the series developed into a success, and has been sold to networks around the globe.\n\nCreated by Jim Rapsas, the series intertwines elements of mystery, drama, romance, and comedy. The writing of the show is structured around various scientific principles, with emotional and academic struggles combined with unfolding mysteries of a preternatural nature. In addition to its consistent popularity among children, it has been recognised by adults as strong family entertainment. Forty-two episodes of the series, each roughly twenty-five minutes in length, have been produced, the last three of which premiered in January 2006. Those three final episodes that aired were combined into a film, Strange Days: Conclusions. The show was filmed at the Auchmar Estate on the Hamilton Escarpment in Hamilton, Ontario.",
+    "imdbId": "tt0337539",
+    "imdbRating": "8.0",
+    "omdbNote": null,
+    "enrichNote": null,
+    "runtimeMinutes": null,
+    "matchedVia": "tmdb-manual",
+    "reviewStatus": "confirmed",
+    "reviewedAt": "2026-11-28T23:58:28.839Z"
   }
 ]
