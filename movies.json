@@ -15122,7 +15122,7 @@
     "isBoxSet": false,
     "includedMovies": [],
     "tmdbTitle": "Mad Men",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2kUtvRXi1jP1LQHiRk0HC1WnzeX.jpg",
     "genre": "Drama",
     "overview": "Set in 1960-1970 New York, this sexy, stylized and provocative drama follows the lives of the ruthlessly competitive men and women of Madison Avenue advertising.",
     "year": "2007",
@@ -15135,7 +15135,10 @@
     "language": "en",
     "enrichNote": null,
     "reviewStatus": "confirmed",
-    "reviewedAt": "2026-11-29T00:00:33.873Z"
+    "reviewedAt": "2026-11-29T00:00:33.873Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795910057956-vyo0u-main-mx12pmu1-fc1ctt.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/2kUtvRXi1jP1LQHiRk0HC1WnzeX.jpg",
+    "posterLocked": true
   },
   {
     "id": "MOV-NEW-1795910108830-uhggs",
