@@ -15186,5 +15186,25 @@
     "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795910108830-uhggs-main-mx12othk-px5n96.jpg",
     "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/mmhlq6JIavgiMZ19zSdNUtgS2PZ.jpg",
     "posterLocked": true
+  },
+  {
+    "id": "MOV-NEW-1795910735375-0ad5u",
+    "title": "Mad Men: Season Seven Part 1",
+    "studio": "",
+    "upc": "031398205722",
+    "ean": null,
+    "mediaType": "tv",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-11-29",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": false,
+    "includedMovies": [],
+    "language": "en",
+    "languageOverride": "en",
+    "languageReviewedAt": "2026-11-29T00:05:35.375Z"
   }
 ]
