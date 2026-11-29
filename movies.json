@@ -15289,7 +15289,10 @@
         "runtimeMinutes": 95,
         "matchNote": null,
         "imdbRating": "7.1",
-        "omdbNote": null
+        "omdbNote": null,
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795918666752-ah1y7-film-2-mx17mhxs-cgsato.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
+        "posterLocked": true
       },
       {
         "title": "Kung fu panda 4",
