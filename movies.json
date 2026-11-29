@@ -15350,6 +15350,9 @@
     "imdbRating": "7.1",
     "omdbNote": null,
     "languageOverride": "en",
-    "languageReviewedAt": "2026-11-29T02:21:55.276Z"
+    "languageReviewedAt": "2026-11-29T02:21:55.276Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795918915276-w8rw5-main-mx17r61r-7bec5h.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+    "posterLocked": true
   }
 ]
