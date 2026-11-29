@@ -15241,16 +15241,64 @@
     "isBoxSet": true,
     "includedMovies": [
       {
-        "title": "Kung fu panda"
+        "title": "Kung fu panda",
+        "tmdbId": 9502,
+        "tmdbTitle": "Kung Fu Panda",
+        "year": "2008",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+        "language": "en",
+        "genre": "Action, Animation, Comedy, Family",
+        "overview": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach.",
+        "imdbId": "tt0441773",
+        "runtimeMinutes": 90,
+        "matchNote": null,
+        "imdbRating": "7.6",
+        "omdbNote": null
       },
       {
-        "title": "Kung fu panda 2"
+        "title": "Kung fu panda 2",
+        "tmdbId": 49444,
+        "tmdbTitle": "Kung Fu Panda 2",
+        "year": "2011",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+        "language": "en",
+        "genre": "Animation, Family, Comedy, Action",
+        "overview": "Po is finally living the dream as the Dragon Warrior—until a shadow from his past comes roaring back. When the ruthless peacock Lord Shen unleashes a devastating new weapon used to wipe out kung fu masters across the land, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first confront the truth of his origins—and find inner peace before his past tears him apart.",
+        "imdbId": "tt1302011",
+        "runtimeMinutes": 91,
+        "matchNote": null,
+        "imdbRating": "7.3",
+        "omdbNote": null
       },
       {
-        "title": "Kung fu panda 3"
+        "title": "Kung fu panda 3",
+        "tmdbId": 140300,
+        "tmdbTitle": "Kung Fu Panda 3",
+        "year": "2016",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
+        "language": "en",
+        "genre": "Animation, Action, Adventure, Comedy, Family",
+        "overview": "While Po and his father are visiting a secret panda village, an evil spirit threatens all of China, forcing Po to form a ragtag army to fight back.",
+        "imdbId": "tt2267968",
+        "runtimeMinutes": 95,
+        "matchNote": null,
+        "imdbRating": "7.1",
+        "omdbNote": null
       },
       {
-        "title": "Kung fu panda 4"
+        "title": "Kung fu panda 4",
+        "tmdbId": 1011985,
+        "tmdbTitle": "Kung Fu Panda 4",
+        "year": "2024",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+        "language": "en",
+        "genre": "Animation, Comedy, Adventure, Action, Family",
+        "overview": "Po is gearing up to become the spiritual leader of his Valley of Peace, but also needs someone to take his place as Dragon Warrior. As such, he will train a new kung fu practitioner for the spot and will encounter a villain called the Chameleon who conjures villains from the past.",
+        "imdbId": "tt21692408",
+        "runtimeMinutes": 94,
+        "matchNote": null,
+        "imdbRating": "6.3",
+        "omdbNote": null
       }
     ],
     "imdbRating": null,
