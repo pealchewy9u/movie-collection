@@ -15205,6 +15205,20 @@
     "includedMovies": [],
     "language": "en",
     "languageOverride": "en",
-    "languageReviewedAt": "2026-11-29T00:05:35.375Z"
+    "languageReviewedAt": "2026-11-29T00:05:35.375Z",
+    "tmdbId": 1104,
+    "tmdbTitle": "Mad Men",
+    "genre": "Drama",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+    "year": "2007",
+    "overview": "Set in 1960-1970 New York, this sexy, stylized and provocative drama follows the lives of the ruthlessly competitive men and women of Madison Avenue advertising.",
+    "imdbId": "tt0804503",
+    "imdbRating": "8.7",
+    "omdbNote": null,
+    "enrichNote": null,
+    "runtimeMinutes": null,
+    "matchedVia": "tmdb-manual",
+    "reviewStatus": "confirmed",
+    "reviewedAt": "2026-11-29T00:05:49.958Z"
   }
 ]
