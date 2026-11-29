@@ -15253,7 +15253,10 @@
         "runtimeMinutes": 90,
         "matchNote": null,
         "imdbRating": "7.6",
-        "omdbNote": null
+        "omdbNote": null,
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795918666752-ah1y7-film-0-mx17m56r-qrj1bc.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+        "posterLocked": true
       },
       {
         "title": "Kung fu panda 2",
