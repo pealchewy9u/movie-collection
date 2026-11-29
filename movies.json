@@ -15223,5 +15223,40 @@
     "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795910735375-0ad5u-main-mx12wbyg-ygsc7w.jpg",
     "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/o0KZ7pkRxHjwLi9Te726uFSP9xk.jpg",
     "posterLocked": true
+  },
+  {
+    "id": "MOV-NEW-1795918666752-ah1y7",
+    "title": "Kung Fu Panda: 4-Movie Collection",
+    "studio": "Dreamworks Animated",
+    "upc": "191329262009",
+    "ean": null,
+    "mediaType": "movie",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-11-29",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": true,
+    "includedMovies": [
+      {
+        "title": "Kung fu panda"
+      },
+      {
+        "title": "Kung fu panda 2"
+      },
+      {
+        "title": "Kung fu panda 3"
+      },
+      {
+        "title": "Kung fu panda 4"
+      }
+    ],
+    "imdbRating": null,
+    "imdbId": null,
+    "tmdbId": null,
+    "tmdbTitle": null,
+    "reviewStatus": "collection"
   }
 ]
