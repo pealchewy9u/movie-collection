@@ -15005,7 +15005,10 @@
     "runtimeMinutes": null,
     "matchedVia": "tmdb-manual",
     "reviewStatus": "confirmed",
-    "reviewedAt": "2026-11-28T23:51:37.314Z"
+    "reviewedAt": "2026-11-28T23:51:37.314Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795909851674-s2vrx-main-mx1i332t-en2kt7.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+    "posterLocked": true
   },
   {
     "id": "MOV-NEW-1795909985393-336xm",
