@@ -2478,7 +2478,7 @@
     "dvdDiscs": 0,
     "digitalCopy": false,
     "genre": "Animation",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/oQ5CnVj3TRifXl2bIOri6H6rfNe.jpg",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/i1lMlxir5E4jyeLlqS2bK1Cn3Tt.jpg",
     "year": "1989",
     "overview": "Now happily married and with a son, martial arts champion Goku must defend Earth from a series of extraterrestrial invaders bent on destruction.",
     "enrichNote": "UPCMDB HTTP 404: {\"error\":\"Not Found\",\"message\":\"No record found for UPC: 704400106514\"}",
@@ -2490,8 +2490,9 @@
     "omdbNote": null,
     "languageOverride": "en",
     "languageReviewedAt": "2026-10-15T21:28:39.995Z",
-    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-0078-main-mvb625ch.jpg",
-    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/oQ5CnVj3TRifXl2bIOri6H6rfNe.jpg"
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-0078-main-mx2d8a0h-i3ipl4.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/i1lMlxir5E4jyeLlqS2bK1Cn3Tt.jpg",
+    "posterLocked": true
   },
   {
     "id": "MOV-0079",
