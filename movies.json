@@ -14322,7 +14322,10 @@
     "tmdbTitle": "Minions: The Rise of Gru",
     "matchedVia": "tmdb-manual",
     "reviewStatus": "confirmed",
-    "reviewedAt": "2026-11-23T21:27:01.245Z"
+    "reviewedAt": "2026-11-23T21:27:01.245Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795469196148-mel3o-main-mx1i2s22-2030vt.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+    "posterLocked": true
   },
   {
     "id": "MOV-NEW-1795469306676-u4rfs",
