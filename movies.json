@@ -15036,7 +15036,10 @@
     "runtimeMinutes": null,
     "matchedVia": "tmdb-manual",
     "reviewStatus": "confirmed",
-    "reviewedAt": "2026-11-28T23:55:36.760Z"
+    "reviewedAt": "2026-11-28T23:55:36.760Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1795909985393-336xm-main-mx12u3uc-kui34k.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+    "posterLocked": true
   },
   {
     "id": "MOV-NEW-1795910026941-ml8h0",
