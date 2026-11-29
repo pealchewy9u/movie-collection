@@ -128,5 +128,14 @@
     "tmdbId": 1102883,
     "posterUrl": "https://image.tmdb.org/t/p/w500/uVcsN3yoHh7ZcJ6ecj1FJfv7dLa.jpg",
     "status": "active"
+  },
+  {
+    "id": "WISH-1795936326764-or3ddu",
+    "title": "Project Hail Mary",
+    "year": "2026",
+    "format": "bluray",
+    "tmdbId": 687163,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+    "status": "active"
   }
 ]
