@@ -15498,6 +15498,9 @@
     "imdbRating": "8.4",
     "omdbNote": null,
     "languageOverride": "en",
-    "languageReviewedAt": "2026-12-03T20:27:50.440Z"
+    "languageReviewedAt": "2026-12-03T20:27:50.440Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1796329670440-lujum-main-mx80b3ew-gryt21.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
+    "posterLocked": true
   }
 ]
