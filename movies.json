@@ -15673,7 +15673,10 @@
         "runtimeMinutes": 111,
         "matchNote": null,
         "imdbRating": "5.0",
-        "omdbNote": null
+        "omdbNote": null,
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1796667179192-sdxne-film-2-mxdl9p7l-2aixky.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/q06saepaXeBdkMibuN4R2fXmgIw.jpg",
+        "posterLocked": true
       }
     ],
     "imdbRating": null,
