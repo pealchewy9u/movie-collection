@@ -15606,5 +15606,40 @@
     "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1796330015161-pter5-main-mx80igfx-yqnoqy.jpg",
     "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/6CtFxG3WbeS8khj0Wzshmqg2zLM.jpg",
     "posterLocked": true
+  },
+  {
+    "id": "MOV-NEW-1796667179192-sdxne",
+    "title": "Halloween Trilogy",
+    "studio": "Universal Studios",
+    "upc": "191329237977",
+    "ean": null,
+    "mediaType": "movie",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-12-07",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": true,
+    "includedMovies": [
+      {
+        "title": "Halloween"
+      },
+      {
+        "title": "Halloween Kills"
+      },
+      {
+        "title": "Halloween Ends"
+      }
+    ],
+    "imdbRating": null,
+    "imdbId": null,
+    "tmdbId": null,
+    "tmdbTitle": null,
+    "reviewStatus": "collection",
+    "language": "en",
+    "languageOverride": "en",
+    "languageReviewedAt": "2026-12-07T18:12:59.192Z"
   }
 ]
