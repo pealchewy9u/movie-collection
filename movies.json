@@ -15655,7 +15655,10 @@
         "runtimeMinutes": 105,
         "matchNote": null,
         "imdbRating": "5.5",
-        "omdbNote": null
+        "omdbNote": null,
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1796667179192-sdxne-film-1-mxdl9lkl-ryy3jo.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/4CclCDyQXBBgz62Qtp3CoflQE5g.jpg",
+        "posterLocked": true
       },
       {
         "title": "Halloween Ends",
