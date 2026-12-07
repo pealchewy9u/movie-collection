@@ -15637,7 +15637,10 @@
         "omdbNote": null,
         "runtimeMinutes": 106,
         "matchNote": null,
-        "matchedVia": "tmdb-manual"
+        "matchedVia": "tmdb-manual",
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1796667179192-sdxne-film-0-mxdl9dxw-lvxncp.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/f7JAX5EGk4GgsEnus6OxyzwpFp7.jpg",
+        "posterLocked": true
       },
       {
         "title": "Halloween Kills"
