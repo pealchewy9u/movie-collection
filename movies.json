@@ -15643,10 +15643,34 @@
         "posterLocked": true
       },
       {
-        "title": "Halloween Kills"
+        "title": "Halloween Kills",
+        "tmdbId": 610253,
+        "tmdbTitle": "Halloween Kills",
+        "year": "2021",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/4CclCDyQXBBgz62Qtp3CoflQE5g.jpg",
+        "language": "en",
+        "genre": "Horror, Thriller",
+        "overview": "Michael manages to free himself from Laurie Strode's trap to resume his ritual bloodbath. As she fights for her life from injuries from their last encounter, she inspires her daughter Karen, her granddaughter Allyson, and all of Haddonfield to rise up against the unstoppable monster.",
+        "imdbId": "tt10665338",
+        "runtimeMinutes": 105,
+        "matchNote": null,
+        "imdbRating": "5.5",
+        "omdbNote": null
       },
       {
-        "title": "Halloween Ends"
+        "title": "Halloween Ends",
+        "tmdbId": 616820,
+        "tmdbTitle": "Halloween Ends",
+        "year": "2022",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/q06saepaXeBdkMibuN4R2fXmgIw.jpg",
+        "language": "en",
+        "genre": "Horror, Thriller",
+        "overview": "Four years after the events of Halloween in 2018, Laurie has decided to liberate herself from fear and rage and embrace life. But when a young man is accused of killing a boy he was babysitting, it ignites a cascade of violence and terror that will force Laurie to finally confront the evil she can’t control, once and for all.",
+        "imdbId": "tt10665342",
+        "runtimeMinutes": 111,
+        "matchNote": null,
+        "imdbRating": "5.0",
+        "omdbNote": null
       }
     ],
     "imdbRating": null,
