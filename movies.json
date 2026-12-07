@@ -15624,7 +15624,20 @@
     "isBoxSet": true,
     "includedMovies": [
       {
-        "title": "Halloween"
+        "title": "Halloween",
+        "tmdbId": 424139,
+        "tmdbTitle": "Halloween",
+        "year": "2018",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/f7JAX5EGk4GgsEnus6OxyzwpFp7.jpg",
+        "language": "en",
+        "genre": "Horror, Thriller",
+        "overview": "Laurie Strode comes to her final confrontation with Michael Myers, the masked figure who has haunted her since she narrowly escaped his killing spree on Halloween night four decades ago.",
+        "imdbId": "tt1502407",
+        "imdbRating": "6.5",
+        "omdbNote": null,
+        "runtimeMinutes": 106,
+        "matchNote": null,
+        "matchedVia": "tmdb-manual"
       },
       {
         "title": "Halloween Kills"
