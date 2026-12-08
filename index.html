@@ -3235,8 +3235,39 @@ function openAddMovie(){
 }
 function closeAddMovie(){wishlistMoveId=null;stopAddCamera();document.getElementById('add-overlay').style.display='none';}
 function showAddDuplicate(){const barcode=document.getElementById('add-barcode').value;const existing=duplicateBarcode(barcode);const el=document.getElementById('add-duplicate');el.style.display=existing?'block':'none';if(existing){el.textContent='Already in your collection: '+existing.title+' ('+existing.id+'). This barcode cannot be added again.';}return existing;}
-// Add-barcode enrichment never replaces an existing collection record. The UPCMDB
-// physical-edition artwork and source details remain in the draft until Save.
+// Barcode providers identify physical editions, not the film itself. Never infer a
+// Blu-ray/DVD/4K format from TMDB movie metadata or from an unmatched product.
+// UPCitemdb's free trial endpoint needs no key; it may be browser/CORS restricted.
+async function lookupUpcitemdbBarcode(barcode){
+ const url='https://api.upcitemdb.com/prod/trial/lookup?upc='+encodeURIComponent(barcode);
+ let response;
+ try{response=await fetch(url,{headers:{Accept:'application/json'},cache:'no-store'});}
+ catch(error){return {item:null,note:'Secondary barcode service unavailable from this browser (network/CORS).'};}
+ if(response.status===404)return {item:null,note:'Secondary database has no result for this exact barcode.'};
+ if(response.status===429)return {item:null,note:'Secondary barcode lookup rate limit reached. Try again later.'};
+ if(!response.ok)return {item:null,note:'Secondary barcode service returned HTTP '+response.status+'.'};
+ let data;
+ try{data=await response.json();}catch(error){return {item:null,note:'Secondary barcode service returned an unreadable response.'};}
+ const items=Array.isArray(data?.items)?data.items:[];
+ // Providers can return loosely related items. Only use a product matching the exact
+ // UPC/EAN/GTIN (or the standard leading-zero EAN-13 / UPC-A equivalent).
+ const sameCode=(a,b)=>{
+  const digits=code=>String(code||'').replace(/\D/g,'');
+  const normalized=code=>{let v=digits(code);if(v.length===14&&v.startsWith('0'))v=v.slice(1);return barcodeKey(v);};
+  return Boolean(digits(a)&&digits(b))&&normalized(a)===normalized(b);
+ };
+ const item=items.find(x=>x&&typeof x.title==='string'&&x.title.trim()&&
+  [x.ean,x.upc,x.gtin].some(code=>sameCode(code,barcode)));
+ if(!item)return {item:null,note:'No verified exact-barcode product in the secondary database.'};
+ const image=Array.isArray(item.images)?item.images.find(url=>typeof url==='string'&&/^https:\/\//i.test(url)):null;
+ return {item:{title:item.title.trim(),productImageUrl:image||null,
+   description:typeof item.description==='string'?item.description:'',
+   brand:typeof item.brand==='string'?item.brand:'',
+   category:typeof item.category==='string'?item.category:''},source:'UPCitemdb'};
+}
+
+// Add-barcode enrichment never replaces an existing collection record.
+// Any matched physical-edition artwork and source details stay in the draft until Save.
 async function autoFindTmdbFromBarcode(barcodeData,lookupTitle){
  const key=localStorage.getItem('tmdbKey');
  if(!key||document.getElementById('add-type')?.value!=='movie')return 'TMDB lookup skipped; you can choose Find on TMDB.';
@@ -3263,48 +3294,84 @@ async function autoFindTmdbFromBarcode(barcodeData,lookupTitle){
  if(!r.ok)throw new Error('TMDB details HTTP '+r.status);
  const d=await r.json();
  // When identified by IMDb ID, cross-check the returned detail's ID.
- if(/^tt\d{5,}$/.test(imdbId)&&d.imdb_id!==imdbId)return 'TMDB identity differed from UPCMDB; choose a match manually.';
+ if(/^tt\d{5,}$/.test(imdbId)&&d.imdb_id!==imdbId)return 'TMDB identity differed from the barcode listing; choose a match manually.';
  const existing=newItemCandidate||{};
- newItemCandidate={...existing,tmdbId:d.id,tmdbTitle:d.title||existing.tmdbTitle,genre:existing.genre||(d.genres||[]).map(g=>g.name).join(', ')||null,overview:existing.overview||d.overview||null,year:existing.year||String(d.release_date||'').slice(0,4)||null,language:d.original_language||existing.language||null,imdbId:existing.imdbId||d.imdb_id||null,runtimeMinutes:runtimeMinutes(d.runtime)||existing.runtimeMinutes||null,matchedVia:'upcmdb+tmdb'};
+ newItemCandidate={...existing,tmdbId:d.id,tmdbTitle:d.title||existing.tmdbTitle,genre:existing.genre||(d.genres||[]).map(g=>g.name).join(', ')||null,overview:existing.overview||d.overview||null,year:existing.year||String(d.release_date||'').slice(0,4)||null,language:d.original_language||existing.language||null,imdbId:existing.imdbId||d.imdb_id||null,runtimeMinutes:runtimeMinutes(d.runtime)||existing.runtimeMinutes||null,matchedVia:(existing.matchedVia||'barcode')+'+tmdb'};
  if(newItemCandidate.language){const select=document.getElementById('add-language');if(select&&[...select.options].some(x=>x.value===newItemCandidate.language))select.value=newItemCandidate.language;}
- // Retain the UPCMDB physical-disc cover, rather than replacing it with a film poster.
+ // Retain any physical-disc cover, rather than replacing it with a film poster.
  return `TMDB verified: ${d.title||lookupTitle}${newItemCandidate.runtimeMinutes?' · '+formatRuntime(newItemCandidate.runtimeMinutes):''}. Review details before saving.`;
 }
 async function lookupNewBarcode(){
  const barcode=document.getElementById('add-barcode').value.replace(/\s/g,'');
  if(!/^\d{8}$|^\d{12,14}$/.test(barcode)){addMsg('Enter a valid 8, 12, 13, or 14 digit barcode.');return;}
  if(showAddDuplicate()){addMsg('Duplicate barcode detected. Nothing has been added.');return;}
- const key=localStorage.getItem('upcmdbKey');if(!key){addMsg('UPCMDB key not configured. Enter the title and choose Find on TMDB.');return;}
  const lookupButton=document.getElementById('add-lookup');
  const saveButtons=[document.getElementById('add-save-close'),document.getElementById('add-save-new')];
- lookupButton.disabled=true;saveButtons.forEach(button=>button.disabled=true);addMsg('Looking up barcode…');
+ lookupButton.disabled=true;saveButtons.forEach(button=>button.disabled=true);
+ addMsg('Looking up barcode…');
+ const currentBarcode=()=>document.getElementById('add-barcode')?.value.replace(/\s/g,'')===barcode;
  try{
-   const response=await fetch(`https://us-central1-upcmdb-cbae5.cloudfunctions.net/api/v1/lookup/${encodeURIComponent(barcode)}`,{headers:{'x-api-key':key},cache:'no-store'});
-   if(!response.ok){addMsg(`Barcode service returned HTTP ${response.status}. Enter title and choose Find on TMDB instead.`);return;}
-   const raw=await response.json(),d=raw.data||raw;
-   if(!d.title){const suggestion=discDistributorFromBarcode(d,barcode);const studio=document.getElementById('add-studio');if(suggestion&&studio&&!studio.value.trim())studio.value=suggestion;addMsg('No product found for this barcode. '+(suggestion?'Studio suggested from barcode family: '+suggestion+' (verify on the case). ':'')+'Enter title and choose Find on TMDB.');return;}
-   // Ignore a late network response if the user changed the barcode mid-search.
-   if(document.getElementById('add-barcode').value.replace(/\s/g,'')!==barcode){addMsg('Barcode changed while searching. Please look it up again.');return;}
-   // Set only from the exact barcode's physical-edition evidence. 4K combo packs win over Blu-ray.
-   // Leave uncertain products requiring explicit selection rather than silently saving Blu-ray.
-   const detectedDistributor=discDistributorFromBarcode(d,barcode);
-   const detectedFormat=physicalFormatFromBarcode(d);
-   document.getElementById('add-format').value=detectedFormat||'';
-   document.getElementById('add-title').value=d.title;
-   if(d.year)document.getElementById('add-year').value=d.year;
-   // Never overwrite a distributor already entered by the owner.
-   const studioInput=document.getElementById('add-studio');
-   if(studioInput && !studioInput.value.trim() && detectedDistributor)studioInput.value=detectedDistributor;
-   newItemCandidate={tmdbTitle:d.title,posterUrl:d.productImageUrl||null,genre:d.genre||null,overview:d.plot||null,year:d.year?String(d.year):null,imdbId:d.imdbID||null,imdbRating:d.imdbRating||null,runtimeMinutes:runtimeMinutes(d.runtime)||runtimeMinutes(d.Runtime)||null,matchedVia:'upcmdb'};
-   if(newItemCandidate.imdbId&&localStorage.getItem('omdbKey'))newItemCandidate=await retryOmdbOnly({...newItemCandidate,mediaType:'movie'},localStorage.getItem('omdbKey'));
-   if(document.getElementById('add-barcode').value.replace(/\s/g,'')!==barcode){newItemCandidate=null;addMsg('Barcode changed while searching. Please look it up again.');return;}
-   let tmdbMessage='';
-   try{addMsg('Barcode found. Checking TMDB for the movie…');tmdbMessage=await autoFindTmdbFromBarcode(d,d.title);}
-   catch(err){tmdbMessage='TMDB lookup unavailable ('+err.message+'). You can find the movie manually.';}
-   const distributorNote=detectedDistributor?' Studio / distributor suggested: '+detectedDistributor+'. Verify on the case.':' Studio / distributor not provided; enter it manually under Additional details if known.';
-   addMsg('Barcode found. '+tmdbMessage+(detectedFormat?' Format suggested from barcode: '+({ '4k':'4K UHD','bluray':'Blu-ray','dvd':'DVD' }[detectedFormat])+'. Verify on the case before saving.':' Format not specified in barcode listing; select the format shown on the case before saving.')+distributorNote);
- }catch(e){addMsg('Barcode lookup failed: '+e.message+'. Enter the title manually.');}
- finally{lookupButton.disabled=false;saveButtons.forEach(button=>{if(button.isConnected)button.disabled=false;});}
+  const key=localStorage.getItem('upcmdbKey');
+  let product=null, source='', primaryNote='';
+  if(key){
+   try{
+    const response=await fetch(`https://us-central1-upcmdb-cbae5.cloudfunctions.net/api/v1/lookup/${encodeURIComponent(barcode)}`,{headers:{'x-api-key':key},cache:'no-store'});
+    if(response.ok){
+     const raw=await response.json(),d=raw.data||raw;
+     if(d&&typeof d.title==='string'&&d.title.trim()){product=d;source='UPCMDB';}
+     else primaryNote='UPCMDB found no product details.';
+    }else primaryNote='UPCMDB HTTP '+response.status+'.';
+   }catch(error){primaryNote='UPCMDB unavailable.';}
+  }else primaryNote='UPCMDB key not configured.';
+  if(!currentBarcode())return;
+  let secondaryNote='';
+  if(!product){
+   addMsg((primaryNote?primaryNote+' ':'')+'Checking second barcode database…');
+   const alternate=await lookupUpcitemdbBarcode(barcode);
+   if(alternate.item){product=alternate.item;source=alternate.source;}
+   else secondaryNote=alternate.note||'No product found in second barcode database.';
+  }
+  if(!currentBarcode())return;
+  if(!product){
+   // A failed barcode search is not a failed scan. Preserve UPC/EAN for saving.
+   const enteredTitle=document.getElementById('add-title').value.trim();
+   const suggestion=discDistributorFromBarcode({},barcode),studio=document.getElementById('add-studio');
+   if(suggestion&&studio&&!studio.value.trim())studio.value=suggestion;
+   addMsg([primaryNote,secondaryNote,'Barcode retained.',
+    enteredTitle?'Choose a TMDB match below.':'Enter the film title and tap Find on TMDB.'].filter(Boolean).join(' '));
+   if(enteredTitle&&localStorage.getItem('tmdbKey'))await searchNewMovieTmdb();
+   return;
+  }
+  const d=product;
+  const detectedDistributor=discDistributorFromBarcode(d,barcode);
+  const detectedFormat=physicalFormatFromBarcode(d);
+  document.getElementById('add-format').value=detectedFormat||'';
+  document.getElementById('add-title').value=d.title;
+  if(d.year)document.getElementById('add-year').value=d.year;
+  const studioInput=document.getElementById('add-studio');
+  if(studioInput&&!studioInput.value.trim()&&detectedDistributor)studioInput.value=detectedDistributor;
+  newItemCandidate={tmdbTitle:d.title,posterUrl:d.productImageUrl||null,genre:d.genre||null,
+   overview:d.plot||null,year:d.year?String(d.year):null,imdbId:d.imdbID||null,
+   imdbRating:d.imdbRating||null,runtimeMinutes:runtimeMinutes(d.runtime)||runtimeMinutes(d.Runtime)||null,
+   matchedVia:source.toLowerCase()};
+  if(newItemCandidate.imdbId&&localStorage.getItem('omdbKey'))
+   newItemCandidate=await retryOmdbOnly({...newItemCandidate,mediaType:'movie'},localStorage.getItem('omdbKey'));
+  if(!currentBarcode()){newItemCandidate=null;return;}
+  let tmdbMessage='';
+  try{addMsg('Barcode found in '+source+'. Checking TMDB…');tmdbMessage=await autoFindTmdbFromBarcode(d,d.title);}
+  catch(error){tmdbMessage='TMDB lookup unavailable ('+error.message+'). Use Find on TMDB to match the film.';}
+  if(!currentBarcode()){newItemCandidate=null;return;}
+  const formatNote=detectedFormat
+   ?' Format suggested: '+({'4k':'4K UHD','bluray':'Blu-ray','dvd':'DVD'}[detectedFormat])+'. Verify on the case.'
+   :' Disc format not confirmed. Select it from the case.';
+  const studioNote=detectedDistributor?' Distributor suggested: '+detectedDistributor+'. Verify on the case.':'';
+  addMsg('Barcode found via '+source+'. '+tmdbMessage+formatNote+studioNote);
+ }catch(error){
+  addMsg('Barcode lookup unavailable ('+error.message+'). Barcode retained; enter the title and choose Find on TMDB.');
+ }finally{
+  if(lookupButton.isConnected)lookupButton.disabled=false;
+  saveButtons.forEach(button=>{if(button.isConnected)button.disabled=false;});
+ }
 }
 async function searchNewMovieTmdb(){
  const title=document.getElementById('add-title').value.trim(),kind=document.getElementById('add-type').value;
@@ -3322,7 +3389,10 @@ async function searchNewMovieTmdb(){
  if(newItemCandidate.year)document.getElementById('add-year').value=newItemCandidate.year;
  if(newItemCandidate.language&&[...document.getElementById('add-language').options].some(x=>x.value===newItemCandidate.language))document.getElementById('add-language').value=newItemCandidate.language;
  const omdb=localStorage.getItem('omdbKey');if(omdb&&imdbId)newItemCandidate=await retryOmdbOnly(newItemCandidate,omdb);
- out.innerHTML='<p class="manager-small">Selected: '+escapeHtml(newItemCandidate.tmdbTitle)+' ('+escapeHtml(newItemCandidate.year||'?')+'). Review the form, then save.</p>';
+ // The lookup field may be a misspelling or partial search; the confirmed TMDB match is the saved title.
+ // Setting .value programmatically does not trigger the oninput handler that clears the selection.
+ if(newItemCandidate.tmdbTitle)document.getElementById('add-title').value=newItemCandidate.tmdbTitle;
+ out.innerHTML='<p class="manager-small">Selected: '+escapeHtml(newItemCandidate.tmdbTitle)+' ('+escapeHtml(newItemCandidate.year||'?')+'). Title updated. Review the form, then save.</p>';
  }catch(e){out.textContent='Could not load selected title: '+e.message;}});
  }catch(e){out.textContent='TMDB search failed: '+e.message;}
 }
