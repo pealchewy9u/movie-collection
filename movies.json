@@ -7960,7 +7960,9 @@
         "posterLocked": true
       }
     ],
-    "reviewStatus": "collection"
+    "reviewStatus": "collection",
+    "boxCoverUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/box-covers/MOV-PHASE4-2026-mxex4goo-uha7lyly.jpg",
+    "imdbRating": null
   },
   {
     "id": "MOV-0204",
