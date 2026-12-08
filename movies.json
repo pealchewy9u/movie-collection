@@ -15929,6 +15929,9 @@
     "imdbRating": "6.2",
     "omdbNote": null,
     "languageOverride": "en",
-    "languageReviewedAt": "2026-12-08T03:30:10.258Z"
+    "languageReviewedAt": "2026-12-08T03:30:10.258Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1796700610258-dzeht-main-mxe55lv4-970awh.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
+    "posterLocked": true
   }
 ]
