@@ -15761,8 +15761,8 @@
   },
   {
     "id": "MOV-NEW-1796699360228-4n8t6",
-    "title": "Spider-Man: No Way Home",
-    "studio": "Disney",
+    "title": "Spiderman",
+    "studio": "",
     "upc": null,
     "ean": "5050629622638",
     "mediaType": "movie",
@@ -15789,6 +15789,9 @@
     "imdbRating": "8.1",
     "omdbNote": null,
     "languageOverride": "en",
-    "languageReviewedAt": "2026-12-08T03:09:20.228Z"
+    "languageReviewedAt": "2026-12-08T03:09:20.228Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1796699360228-4n8t6-main-mxe4ppls.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+    "posterLocked": true
   }
 ]
