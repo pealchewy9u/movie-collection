@@ -8732,7 +8732,7 @@
     "dvdDiscs": 2,
     "digitalCopy": true,
     "genre": "Drama",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/pOC3DmU47X98Sv5vaPnmgjG30eY.jpg",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/97ltUiy5ZVV0nZNoJ75J7tZR8x8.jpg",
     "year": "2012",
     "overview": "A behind-the-scenes look at the people who make a nightly cable-news program. Focusing on a network anchor, his new executive producer, the newsroom staff and their boss, the series tracks their quixotic mission to do the news well in the face of corporate and commercial obstacles-not to mention their own personal entanglements.",
     "enrichNote": "UPCMDB HTTP 404: {\"error\":\"Not Found\",\"message\":\"No record found for UPC: 883929265275\"}",
@@ -8742,8 +8742,9 @@
     "imdbId": "tt1870479",
     "imdbRating": "8.6",
     "omdbNote": null,
-    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-0222-main-mvb78h83.jpg",
-    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/pOC3DmU47X98Sv5vaPnmgjG30eY.jpg"
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-0222-main-mxgj3vxk-livjrl.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/97ltUiy5ZVV0nZNoJ75J7tZR8x8.jpg",
+    "posterLocked": true
   },
   {
     "id": "MOV-0223",
