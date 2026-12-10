@@ -94,64 +94,6 @@
     overflow: hidden; font-size: 40px;
   }
   .cf-cover img { width: 100%; height: 100%; object-fit: cover; }
-  /* Interstellar-only Cover Flow experiment. Keep every animated layer inside
-     the same rounded poster silhouette, including on Safari during 3D tilt. */
-  .cf-cover.interstellar-live {
-    position: relative; isolation: isolate; overflow: hidden;
-    border-radius: 8px; -webkit-mask-image: -webkit-radial-gradient(white, black);
-    clip-path: inset(0 round 8px);
-  }
-  .cf-cover.interstellar-live img {
-    display: block; transform-origin: 50% 48%; will-change: transform;
-  }
-  .cf-cover.interstellar-live::before,
-  .cf-cover.interstellar-live::after {
-    content: ''; position: absolute; inset: 0; border-radius: inherit;
-    pointer-events: none; opacity: 0; z-index: 1;
-  }
-  /* A clearly visible moving light sweep rather than an almost invisible glow. */
-  .cf-cover.interstellar-live::before {
-    background: conic-gradient(from 40deg at 50% 50%,
-      transparent 0deg, transparent 55deg, rgba(255,245,219,.72) 88deg,
-      rgba(255,228,163,.24) 105deg, transparent 138deg,
-      transparent 202deg, rgba(120,178,255,.35) 237deg, transparent 272deg,
-      transparent 360deg);
-    mix-blend-mode: screen;
-  }
-  .cf-cover.interstellar-live::after {
-    background: linear-gradient(115deg, transparent 17%, rgba(195,223,255,.08) 37%,
-      rgba(255,241,202,.48) 49%, rgba(199,226,255,.12) 59%, transparent 78%);
-    mix-blend-mode: screen;
-  }
-  .cf-card.interstellar-playing .cf-cover.interstellar-live img {
-    animation: interstellar-depth 5s ease-in-out infinite alternate;
-  }
-  .cf-card.interstellar-playing .cf-cover.interstellar-live::before {
-    opacity: .8; animation: interstellar-orbit 6s linear infinite;
-  }
-  .cf-card.interstellar-playing .cf-cover.interstellar-live::after {
-    opacity: .8; animation: interstellar-light-pass 3.5s ease-in-out infinite alternate;
-  }
-  @keyframes interstellar-depth {
-    from { transform: scale(1); filter: brightness(1); }
-    to { transform: scale(1.085); filter: brightness(1.15); }
-  }
-  @keyframes interstellar-orbit { to { transform: rotate(360deg); } }
-  @keyframes interstellar-light-pass {
-    from { transform: translateX(-65%); opacity: .12; }
-    to { transform: translateX(65%); opacity: .85; }
-  }
-  @media (min-width:900px) {
-    .cf-cover.interstellar-live { border-radius: 9px; clip-path: inset(0 round 9px); }
-  }
-  @media (prefers-reduced-motion:reduce) {
-    .cf-card.interstellar-playing .cf-cover.interstellar-live img,
-    .cf-card.interstellar-playing .cf-cover.interstellar-live::before,
-    .cf-card.interstellar-playing .cf-cover.interstellar-live::after { animation:none; }
-    .cf-card.interstellar-playing .cf-cover.interstellar-live::before,
-    .cf-card.interstellar-playing .cf-cover.interstellar-live::after { opacity:0; }
-  }
-
   .cf-reflection, .cf-reflection-placeholder {
     width: 150px; height: 110px; border-radius: 8px;
     display: flex; align-items: center; justify-content: center; background: var(--surface-raised);
@@ -1013,7 +955,7 @@ function renderCoverFlow() {
   const items = coverFlowItems();
   scroll.innerHTML = items.map(m => `
     <div class="cf-card" data-id="${escapeHtml(m.id)}">
-      ${m.id==='MOV-0155' ? coverHtml(m, 'cf-cover interstellar-live', 'cf-cover-placeholder') : coverHtml(m, 'cf-cover', 'cf-cover-placeholder')}
+      ${coverHtml(m, 'cf-cover', 'cf-cover-placeholder')}
       ${coverHtml(m, 'cf-reflection', 'cf-reflection-placeholder')}
     </div>
   `).join('');
@@ -1052,24 +994,7 @@ function renderCoverFlow() {
     `;
     const watched=caption.querySelector('#cf-watched');if(watched)watched.onclick=()=>recordMovieWatch(m.id);
   }
-  // Pause while swiping and resume only when Interstellar is centered and idle.
-  // A reduced-motion preference always disables the effect.
-  let livePosterTimer;
-  function updateInterstellarMotion() {
-    scroll.querySelectorAll('.cf-card.interstellar-playing').forEach(el=>el.classList.remove('interstellar-playing'));
-    if(document.hidden || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const card=scroll.querySelector('.cf-card[data-id="MOV-0155"]');
-    if(!card || !card.querySelector('.interstellar-live img'))return;
-    const bounds=scroll.getBoundingClientRect(), rect=card.getBoundingClientRect();
-    if(Math.abs(rect.left+rect.width/2-(bounds.left+bounds.width/2))<rect.width*.35)card.classList.add('interstellar-playing');
-  }
-  function scheduleInterstellarMotion() {
-    clearTimeout(livePosterTimer);
-    scroll.querySelectorAll('.cf-card.interstellar-playing').forEach(el=>el.classList.remove('interstellar-playing'));
-    livePosterTimer=setTimeout(updateInterstellarMotion,550);
-  }
-  scroll.onscroll = () => {requestAnimationFrame(updateTiltAndCaption);scheduleInterstellarMotion();};
-  scheduleInterstellarMotion();
+  scroll.onscroll = () => requestAnimationFrame(updateTiltAndCaption);
   scroll.querySelectorAll('.cf-card').forEach(el => {
     el.addEventListener('click', () => openCoverFlowDetail(el.dataset.id));
   });
