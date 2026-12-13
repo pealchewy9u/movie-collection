@@ -16033,5 +16033,37 @@
     "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1796853855354-jnnlc-main-mxgpxebn-8m54be.jpg",
     "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/8c2WPelCYb3ArKYAnBCJ5RVSnBe.jpg",
     "posterLocked": true
+  },
+  {
+    "id": "MOV-NEW-1797192242160-kqcz6",
+    "title": "Miss Congeniality / Miss Congeniality 2: Armed and Fabulous",
+    "studio": "Warner Home Video",
+    "upc": "883929106356",
+    "ean": null,
+    "mediaType": "movie",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-12-13",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": true,
+    "includedMovies": [
+      {
+        "title": "Miss Congeniality"
+      },
+      {
+        "title": "Miss Congeniality 2"
+      }
+    ],
+    "imdbRating": null,
+    "imdbId": null,
+    "tmdbId": null,
+    "tmdbTitle": null,
+    "reviewStatus": "collection",
+    "language": "en",
+    "languageOverride": "en",
+    "languageReviewedAt": "2026-12-13T20:04:02.160Z"
   }
 ]
