@@ -16082,7 +16082,10 @@
         "imdbRating": "5.2",
         "omdbNote": null,
         "runtimeMinutes": 115,
-        "matchedVia": "tmdb-manual"
+        "matchedVia": "tmdb-manual",
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1797192242160-kqcz6-film-1-mxm9wu42-4qtm8b.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/gcYoIHND3ugn2VH1cNHHNQasEyI.jpg",
+        "posterLocked": true
       }
     ],
     "imdbRating": null,
