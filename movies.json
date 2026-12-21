@@ -16266,6 +16266,9 @@
     "imdbRating": "6.6",
     "omdbNote": null,
     "languageOverride": "en",
-    "languageReviewedAt": "2026-12-21T22:34:47.729Z"
+    "languageReviewedAt": "2026-12-21T22:34:47.729Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1797892487729-rympt-main-mxxurxrv-2icm3x.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/ldfCF9RhR40mppkzmftxapaHeTo.jpg",
+    "posterLocked": true
   }
 ]
