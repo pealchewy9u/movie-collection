@@ -16323,10 +16323,23 @@
     "isBoxSet": true,
     "includedMovies": [
       {
-        "title": "Happy Feet"
+        "title": "Happy Feet",
+        "matchNote": "Multiple possible movies — choose manually"
       },
       {
-        "title": "Happy Feet Two"
+        "title": "Happy Feet Two",
+        "tmdbId": 65759,
+        "tmdbTitle": "Happy Feet Two",
+        "year": "2011",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/2gWiQ4mn85jcXtREVePlVViupeV.jpg",
+        "language": "en",
+        "genre": "Animation, Comedy, Family",
+        "overview": "Mumble the penguin has a problem: his son Erik, who is reluctant to dance, encounters the Mighty Sven — a penguin who can fly! Things get worse for Mumble when the world is shaken by powerful forces, causing him to bring together the penguin nations and their allies to set things right.",
+        "imdbId": "tt1402488",
+        "runtimeMinutes": 99,
+        "matchNote": null,
+        "imdbRating": "5.8",
+        "omdbNote": null
       }
     ],
     "imdbRating": null,
