@@ -16336,7 +16336,10 @@
         "imdbRating": "6.4",
         "omdbNote": null,
         "runtimeMinutes": 108,
-        "matchedVia": "tmdb-manual"
+        "matchedVia": "tmdb-manual",
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798151320979-3z4n8-film-0-my24vxwx-mh36fe.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/zP4CK9O70P8GDilfTkPm4lrmaks.jpg",
+        "posterLocked": true
       },
       {
         "title": "Happy Feet Two",
