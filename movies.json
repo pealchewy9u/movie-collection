@@ -16305,5 +16305,38 @@
     "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798076264639-2y95d-main-my0w72wd-7tiwyu.jpg",
     "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/bYixINmclYNkF64iVRHhp6LE8xn.jpg",
     "posterLocked": true
+  },
+  {
+    "id": "MOV-NEW-1798151320979-3z4n8",
+    "title": "Happy Feet / Happy Feet 2",
+    "studio": "Warner Home Video",
+    "upc": "883929279944",
+    "ean": null,
+    "mediaType": "movie",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-12-24",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": true,
+    "includedMovies": [
+      {
+        "title": "Happy Feet"
+      },
+      {
+        "title": "Happy Feet Two"
+      }
+    ],
+    "imdbRating": null,
+    "imdbId": null,
+    "tmdbId": null,
+    "tmdbTitle": null,
+    "reviewStatus": "collection",
+    "year": "2011",
+    "language": "en",
+    "languageOverride": "en",
+    "languageReviewedAt": "2026-12-24T22:28:40.980Z"
   }
 ]
