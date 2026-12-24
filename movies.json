@@ -16339,7 +16339,10 @@
         "runtimeMinutes": 99,
         "matchNote": null,
         "imdbRating": "5.8",
-        "omdbNote": null
+        "omdbNote": null,
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798151320979-3z4n8-film-1-my24vljr-nmmg8d.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/2gWiQ4mn85jcXtREVePlVViupeV.jpg",
+        "posterLocked": true
       }
     ],
     "imdbRating": null,
