@@ -16401,6 +16401,9 @@
     "imdbRating": "7.5",
     "omdbNote": null,
     "languageOverride": "en",
-    "languageReviewedAt": "2026-12-26T21:00:53.278Z"
+    "languageReviewedAt": "2026-12-26T21:00:53.278Z",
+    "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798318853277-phrla-main-my4wm64z-q1tp8j.jpg",
+    "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+    "posterLocked": true
   }
 ]
