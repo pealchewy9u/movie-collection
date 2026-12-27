@@ -16505,7 +16505,10 @@
         "runtimeMinutes": 125,
         "matchNote": null,
         "imdbRating": "8.2",
-        "omdbNote": null
+        "omdbNote": null,
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798392951741-u5emv-film-0-my64qtef-8p7rcy.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/frZj5djlU9hFEjMcL21RJZVuG5O.jpg",
+        "posterLocked": true
       },
       {
         "title": "Aparajito",
