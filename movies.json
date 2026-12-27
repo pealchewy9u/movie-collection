@@ -16524,7 +16524,10 @@
         "imdbRating": "8.2",
         "omdbNote": null,
         "runtimeMinutes": 110,
-        "matchedVia": "tmdb-manual"
+        "matchedVia": "tmdb-manual",
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798392951741-u5emv-film-1-my64reeo-v3sktl.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/qvR2Qs42WHwCEcuwhQnterU3gVY.jpg",
+        "posterLocked": true
       },
       {
         "title": "Apur sansar",
