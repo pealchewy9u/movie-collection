@@ -16475,5 +16475,41 @@
     "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798392881698-bo2w6-main-my64ouej-kcxukd.jpg",
     "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/z79MzBerDAW2EOQZCobFTO4dJ7P.jpg",
     "posterLocked": true
+  },
+  {
+    "id": "MOV-NEW-1798392951741-u5emv",
+    "title": "The Apu Trilogy",
+    "studio": "Criterion Collection",
+    "upc": "715515154611",
+    "ean": null,
+    "mediaType": "movie",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-12-27",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": true,
+    "includedMovies": [
+      {
+        "title": "Pather Panchali"
+      },
+      {
+        "title": "Aparajito"
+      },
+      {
+        "title": "Apur sansar"
+      }
+    ],
+    "imdbRating": null,
+    "imdbId": null,
+    "tmdbId": null,
+    "tmdbTitle": null,
+    "reviewStatus": "collection",
+    "year": "2015",
+    "language": "en",
+    "languageOverride": "en",
+    "languageReviewedAt": "2026-12-27T17:35:51.741Z"
   }
 ]
