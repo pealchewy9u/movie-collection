@@ -16543,7 +16543,10 @@
         "imdbRating": "8.4",
         "omdbNote": null,
         "runtimeMinutes": 107,
-        "matchedVia": "tmdb-manual"
+        "matchedVia": "tmdb-manual",
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798392951741-u5emv-film-2-my64rmpw-8v6nr5.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/6Tz1Q69o2n3Zwb0ZffzPL0nFt2T.jpg",
+        "posterLocked": true
       }
     ],
     "imdbRating": null,
