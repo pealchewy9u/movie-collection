@@ -16646,7 +16646,10 @@
         "runtimeMinutes": 90,
         "matchNote": null,
         "imdbRating": "6.3",
-        "omdbNote": null
+        "omdbNote": null,
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798487987726-tu2up-film-2-my7pcn2b-tgjcre.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/mp9CzKxLa2i7yblMXUrzVfGqsCo.jpg",
+        "posterLocked": true
       }
     ],
     "imdbRating": null,
