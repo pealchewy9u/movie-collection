@@ -16594,5 +16594,41 @@
     "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798411545816-7shsq-main-my6fswbm-byc1jb.jpg",
     "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
     "posterLocked": true
+  },
+  {
+    "id": "MOV-NEW-1798487987726-tu2up",
+    "title": "Rush Hour Trilogy",
+    "studio": "New Line Home Video",
+    "upc": "883929458066",
+    "ean": null,
+    "mediaType": "movie",
+    "blurayDiscs": 1,
+    "dvdDiscs": 0,
+    "is4k": false,
+    "formatOverride": "bluray",
+    "dateAdded": "2026-12-28",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": true,
+    "includedMovies": [
+      {
+        "title": "Rush Hour"
+      },
+      {
+        "title": "Rush Hour 2"
+      },
+      {
+        "title": "Rush Hour 3"
+      }
+    ],
+    "imdbRating": null,
+    "imdbId": null,
+    "tmdbId": null,
+    "tmdbTitle": null,
+    "reviewStatus": "collection",
+    "year": "2016",
+    "language": "en",
+    "languageOverride": "en",
+    "languageReviewedAt": "2026-12-28T19:59:47.726Z"
   }
 ]
