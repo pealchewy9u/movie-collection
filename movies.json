@@ -16625,7 +16625,10 @@
         "imdbRating": "7.1",
         "omdbNote": null,
         "runtimeMinutes": 97,
-        "matchedVia": "tmdb-manual"
+        "matchedVia": "tmdb-manual",
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798487987726-tu2up-film-0-my7pcx9b-4dti6n.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/3WsLE6FtxEPRa6U9sbY1ckrn39s.jpg",
+        "posterLocked": true
       },
       {
         "title": "Rush Hour 2",
