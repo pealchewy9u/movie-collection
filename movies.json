@@ -16628,7 +16628,10 @@
         "runtimeMinutes": 90,
         "matchNote": null,
         "imdbRating": "6.7",
-        "omdbNote": null
+        "omdbNote": null,
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798487987726-tu2up-film-1-my7pcjg5-t5k6e6.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/aBQf2vMiCINeVC9v6BGVYKXurTh.jpg",
+        "posterLocked": true
       },
       {
         "title": "Rush Hour 3",
