@@ -16724,7 +16724,10 @@
         "imdbId": "tt16360004",
         "runtimeMinutes": null,
         "matchNote": null,
-        "omdbNote": "OMDb had no rating for this title"
+        "omdbNote": "OMDb had no rating for this title",
+        "archivedPosterUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/posters/MOV-NEW-1798745869792-54sdu-film-1-mybyv9ai-82bti5.jpg",
+        "archivedSourcePosterUrl": "https://image.tmdb.org/t/p/w500/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
+        "posterLocked": true
       }
     ],
     "imdbRating": null,
