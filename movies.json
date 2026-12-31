@@ -16695,10 +16695,33 @@
     "isBoxSet": true,
     "includedMovies": [
       {
-        "title": "Spider-Man: Across the Spider-Verse"
+        "title": "Spider-Man: Across the Spider-Verse",
+        "tmdbId": 569094,
+        "tmdbTitle": "Spider-Man: Across the Spider-Verse",
+        "year": "2023",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/b0h6oQPbfGIE4xohgl0Y4mAoYVk.jpg",
+        "language": "en",
+        "genre": "Animation, Action, Adventure, Science Fiction",
+        "overview": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+        "imdbId": "tt9362722",
+        "runtimeMinutes": 140,
+        "matchNote": null,
+        "imdbRating": "8.5",
+        "omdbNote": null
       },
       {
-        "title": "Spider-Man: Beyond the Spider-Verse"
+        "title": "Spider-Man: Beyond the Spider-Verse",
+        "tmdbId": 911916,
+        "tmdbTitle": "Spider-Man: Beyond the Spider-Verse",
+        "year": "2027",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
+        "language": "en",
+        "genre": "Animation, Action, Adventure, Science Fiction",
+        "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+        "imdbId": "tt16360004",
+        "runtimeMinutes": null,
+        "matchNote": null,
+        "omdbNote": "OMDb had no rating for this title"
       }
     ],
     "imdbRating": null,
