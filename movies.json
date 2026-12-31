@@ -16677,5 +16677,37 @@
     "languageOverride": "en",
     "languageReviewedAt": "2026-12-28T19:59:47.726Z",
     "boxCoverUrl": "https://raw.githubusercontent.com/pealchewy9u/movie-collection/main/box-covers/MOV-NEW-1798487987726-tu2up-my7pcdq5-4ueodoai.jpg"
+  },
+  {
+    "id": "MOV-NEW-1798745869792-54sdu",
+    "title": "Spider-Man: Across The Spider-Verse / Spider-Man: Into The Spider-Verse - AMZ Multi-Feature (2 Disc) UHD + Digital ( Exclusive)",
+    "studio": "Sony Pictures",
+    "upc": "043396634107",
+    "ean": null,
+    "mediaType": "movie",
+    "blurayDiscs": 2,
+    "dvdDiscs": 0,
+    "is4k": true,
+    "formatOverride": "4k",
+    "dateAdded": "2026-12-31",
+    "releaseDate": null,
+    "countryCode": null,
+    "isBoxSet": true,
+    "includedMovies": [
+      {
+        "title": "Spider-Man: Across the Spider-Verse"
+      },
+      {
+        "title": "Spider-Man: Beyond the Spider-Verse"
+      }
+    ],
+    "imdbRating": null,
+    "imdbId": null,
+    "tmdbId": null,
+    "tmdbTitle": null,
+    "reviewStatus": "collection",
+    "language": "en",
+    "languageOverride": "en",
+    "languageReviewedAt": "2026-12-31T19:37:49.792Z"
   }
 ]
